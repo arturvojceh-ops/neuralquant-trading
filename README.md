@@ -166,37 +166,6 @@ python scripts/ab_test.py --model-a v1.0 --model-b v2.0
 python scripts/analyze_ab_test.py --test-id test123
 ```
 
----
-
-## **Documentation**
-
-- **[Technical Architecture](docs/architecture.md)**
-- **[API Reference](docs/api.md)**
-- **[MLOps Guide](docs/mlops.md)**
-- **[Model Documentation](docs/models.md)**
-- **[Deployment Guide](docs/deployment.md)**
-
----
-
-## **Contributing**
-
-We welcome contributions from the AI/ML community. Please see our [Contributing Guide](CONTRIBUTING.md) for details.
-
----
-
-## **License**
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
-
-## **Contact**
-
-- **Project Lead**: NeuralQuant Team
-- **Email**: contact@neuralquant.ai
-- **Website**: https://neuralquant.ai
-
----
 
 ## **Citation**
 
@@ -213,4 +182,3 @@ If you use this project in your research, please cite:
 
 ---
 
-**NeuralQuant Trading - Demonstrating World-Class AI/ML Engineering Excellence**
